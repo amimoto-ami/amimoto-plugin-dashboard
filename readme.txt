@@ -66,7 +66,7 @@ B: Install through FTP or SFTP
 * Fix small bug
 
 = 0.5.1 =
-* Fix distirbution id bug
+* Fix distribution id bug
 
 = 0.5.0 =
 * Fix small bug
